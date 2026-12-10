@@ -1,0 +1,22 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "World Bank Macro + ECB FX Market-Sizing Radar Output",
+  "type": "object",
+  "properties": {
+    "summary": {
+      "type": "string",
+      "title": "Run Summary (JSON)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "brief": {
+      "type": "string",
+      "title": "Macro Market Brief (Markdown)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/MACRO_MARKET_BRIEF.md"
+    },
+    "records": {
+      "type": "string",
+      "title": "Normalized Country Macro & FX Profiles Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

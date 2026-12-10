@@ -1,0 +1,133 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Normalized Macro Market-Sizing & ECB FX Country Profiles",
+      "transformation": {
+        "fields": [
+          "iso2",
+          "iso3",
+          "country_name",
+          "region",
+          "income_level",
+          "market_sizing_score",
+          "market_tier",
+          "gdp_usd",
+          "gdp_per_capita_usd",
+          "gdp_per_capita_ppp_intl",
+          "cpi_inflation_pct",
+          "population",
+          "internet_penetration_pct",
+          "estimated_online_population",
+          "rnd_spend_pct_gdp",
+          "trade_openness_pct_gdp",
+          "currency_code",
+          "fx_rate_vs_base",
+          "fx_30d_change_pct",
+          "fx_30d_annualized_vol_pct",
+          "saas_purchasing_power_index",
+          "suggested_localized_monthly_price_local",
+          "source_feeds_label"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "iso2": {
+            "label": "ISO2",
+            "format": "text"
+          },
+          "iso3": {
+            "label": "ISO3",
+            "format": "text"
+          },
+          "country_name": {
+            "label": "Country",
+            "format": "text"
+          },
+          "region": {
+            "label": "Region",
+            "format": "text"
+          },
+          "income_level": {
+            "label": "Income Level",
+            "format": "text"
+          },
+          "market_sizing_score": {
+            "label": "Score (0-100)",
+            "format": "number"
+          },
+          "market_tier": {
+            "label": "Market Tier",
+            "format": "text"
+          },
+          "gdp_usd": {
+            "label": "GDP (USD)",
+            "format": "number"
+          },
+          "gdp_per_capita_usd": {
+            "label": "GDP / Capita (USD)",
+            "format": "number"
+          },
+          "gdp_per_capita_ppp_intl": {
+            "label": "PPP GDP / Capita",
+            "format": "number"
+          },
+          "cpi_inflation_pct": {
+            "label": "CPI Inflation %",
+            "format": "number"
+          },
+          "population": {
+            "label": "Population",
+            "format": "number"
+          },
+          "internet_penetration_pct": {
+            "label": "Internet %",
+            "format": "number"
+          },
+          "estimated_online_population": {
+            "label": "Online TAM",
+            "format": "number"
+          },
+          "rnd_spend_pct_gdp": {
+            "label": "R&D % GDP",
+            "format": "number"
+          },
+          "trade_openness_pct_gdp": {
+            "label": "Trade % GDP",
+            "format": "number"
+          },
+          "currency_code": {
+            "label": "Currency",
+            "format": "text"
+          },
+          "fx_rate_vs_base": {
+            "label": "FX vs Base",
+            "format": "number"
+          },
+          "fx_30d_change_pct": {
+            "label": "FX 30d %",
+            "format": "number"
+          },
+          "fx_30d_annualized_vol_pct": {
+            "label": "FX 30d Ann Vol %",
+            "format": "number"
+          },
+          "saas_purchasing_power_index": {
+            "label": "SaaS PP Index",
+            "format": "number"
+          },
+          "suggested_localized_monthly_price_local": {
+            "label": "Localized Price",
+            "format": "number"
+          },
+          "source_feeds_label": {
+            "label": "Sources",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

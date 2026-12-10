@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "worldbank-macro-fx-country-radar-mcp",
+  "title": "Official World Bank Macro + ECB FX Market-Sizing Radar MCP",
+  "description": "Query strictly official unauthenticated public JSON APIs (World Bank /v2 country & macro indicators, Frankfurter ECB /v1/latest & time-series FX reference rates/volatility with api.frankfurter.app fallback, and REST Countries /v3.1) with DNS-pinned HTTPS SSRF allowlist, 32 MiB bounded reads, and Zero-PII scrubbing. Computes B2B SaaS International Market-Sizing & Macro Stability Score (0-100), FX-adjusted purchasing power & localized pricing parity, and generates MACRO_MARKET_BRIEF.md with Hosted/Stdio MCP support.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

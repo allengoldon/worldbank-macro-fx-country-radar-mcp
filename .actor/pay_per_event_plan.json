@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "currency": "USD",
+  "pricingModel": "PAY_PER_EVENT",
+  "events": [
+    {
+      "eventName": "actor-start",
+      "title": "Actor Run Start",
+      "description": "Charged once when a World Bank Macro + ECB FX Country Radar run initializes.",
+      "priceUsd": 0.005,
+      "priceMicroUsd": 5000
+    },
+    {
+      "eventName": "macro-api-query",
+      "title": "Official Macro / FX API Query",
+      "description": "Charged per official unauthenticated public JSON API request executed against World Bank (/v2/), Frankfurter ECB FX (api.frankfurter.dev / api.frankfurter.app), or REST Countries (/v3.1/).",
+      "priceUsd": 0.006,
+      "priceMicroUsd": 6000
+    },
+    {
+      "eventName": "country-profile-emitted",
+      "title": "Country Macro & FX Profile Emitted",
+      "description": "Charged per Zero-PII scrubbed, market-sizing scored, FX-adjusted country profile record emitted.",
+      "priceUsd": 0.002,
+      "priceMicroUsd": 2000
+    }
+  ]
+}

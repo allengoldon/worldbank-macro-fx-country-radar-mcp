@@ -1,0 +1,132 @@
+{
+  "title": "Official World Bank Macro + ECB FX Market-Sizing Radar Input",
+  "description": "Query official unauthenticated World Bank (/v2/), ECB Frankfurter (/v1/latest & historical volatility), and REST Countries (/v3.1/) JSON APIs to compute B2B SaaS International Market-Sizing & Macro Stability Scores (0-100), FX-adjusted purchasing power summaries, and MACRO_MARKET_BRIEF.md with Zero-PII compliance.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "countries": {
+      "title": "Target Countries (ISO2 / ISO3 Codes)",
+      "type": "array",
+      "description": "List of ISO 3166-1 alpha-2 or alpha-3 country codes to evaluate (for example: ['US', 'DE', 'JP', 'SG', 'GB', 'CA', 'AU', 'FR', 'NL', 'BR', 'IN', 'KR']).",
+      "editor": "stringList",
+      "default": [
+        "US",
+        "DE",
+        "JP",
+        "SG",
+        "GB",
+        "CA",
+        "AU",
+        "KR"
+      ],
+      "prefill": [
+        "US",
+        "DE",
+        "JP",
+        "SG",
+        "GB",
+        "CA",
+        "AU",
+        "KR"
+      ]
+    },
+    "baseCurrency": {
+      "title": "FX Anchor / Base Currency",
+      "type": "string",
+      "description": "3-letter ECB/ISO 4217 base currency for FX reference rates, volatility, and purchasing power conversions (e.g. 'USD', 'EUR', 'GBP').",
+      "editor": "textfield",
+      "default": "USD",
+      "prefill": "USD"
+    },
+    "fxLookbackDays": {
+      "title": "FX Volatility Lookback Window (Days)",
+      "type": "integer",
+      "description": "Number of calendar days for ECB historical FX rate volatility and 30-day change calculation (7-90).",
+      "editor": "number",
+      "default": 30,
+      "minimum": 7,
+      "maximum": 90
+    },
+    "referenceSaasPriceUsd": {
+      "title": "Reference B2B SaaS Monthly List Price (Base Currency)",
+      "type": "number",
+      "description": "Reference monthly B2B SaaS tier price in base currency (for example 49.0 USD) used to compute PPP & FX-adjusted localized country pricing suggestions.",
+      "editor": "number",
+      "default": 49.0,
+      "minimum": 1.0
+    },
+    "includeRestCountries": {
+      "title": "Query REST Countries (/v3.1/) Enrichment",
+      "type": "boolean",
+      "description": "When true, queries https://restcountries.com/v3.1/ for supplemental metadata and handles deprecation or unavailability gracefully without bypass.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "minScore": {
+      "title": "Minimum Market-Sizing Score (0-100)",
+      "type": "number",
+      "description": "Optional filter to emit only countries meeting at least this B2B SaaS Market-Sizing & Macro Stability Score.",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 100
+    },
+    "minInternetPct": {
+      "title": "Minimum Internet Penetration (%)",
+      "type": "number",
+      "description": "Optional filter requiring at least this internet penetration percentage (0-100).",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 100
+    },
+    "maxInflationPct": {
+      "title": "Maximum CPI Inflation (%)",
+      "type": "number",
+      "description": "Optional upper bound on annual CPI inflation (%). Set to 0 to disable ceiling filter.",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0
+    },
+    "sortBy": {
+      "title": "Ranking Sort Order",
+      "type": "string",
+      "description": "Sort country profiles by market_sizing_score_desc, gdp_desc, gdp_per_capita_desc, online_tam_desc, or fx_stability_asc.",
+      "editor": "select",
+      "enum": [
+        "market_sizing_score_desc",
+        "gdp_desc",
+        "gdp_per_capita_desc",
+        "online_tam_desc",
+        "fx_stability_asc"
+      ],
+      "default": "market_sizing_score_desc"
+    },
+    "maxResults": {
+      "title": "Max Country Profiles to Emit",
+      "type": "integer",
+      "description": "Maximum normalized country profiles emitted to the dataset (1-50).",
+      "editor": "number",
+      "default": 20,
+      "prefill": 20,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "userAgent": {
+      "title": "Custom Descriptive User-Agent",
+      "type": "string",
+      "description": "Optional descriptive User-Agent header sent to official public macro & FX APIs.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "maxBudgetCents": {
+      "title": "Optional Budget Cap (USD Cents)",
+      "type": "integer",
+      "description": "Optional soft budget cap in US cents (for example: 25 means $0.25). Leave at 0 to inherit Apify platform spending limits.",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0
+    }
+  },
+  "required": []
+}

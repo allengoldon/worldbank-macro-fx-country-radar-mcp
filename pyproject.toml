@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "worldbank-macro-fx-country-radar-mcp"
+version = "0.1.0"
+description = "Official World Bank Macro Indicators + ECB FX Reference Rates & Volatility Market-Sizing Radar with B2B SaaS 0-100 Scoring, FX-Adjusted Purchasing Power, Zero-PII Scrubbing, and Hosted/Stdio MCP Support."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "DevPulse Labs"}
+]
+keywords = [
+  "worldbank",
+  "ecb",
+  "frankfurter",
+  "macroeconomics",
+  "fx-rates",
+  "market-sizing",
+  "b2b-saas",
+  "purchasing-power",
+  "mcp",
+  "apify"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Internet :: WWW/HTTP"
+]
+dependencies = []
+
+[project.optional-dependencies]
+apify = ["apify>=2.0.0,<4.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/allengoldon/worldbank-macro-fx-country-radar-mcp"
+Repository = "https://github.com/allengoldon/worldbank-macro-fx-country-radar-mcp"
+Issues = "https://github.com/allengoldon/worldbank-macro-fx-country-radar-mcp/issues"
+Catalog = "https://apify.com/devpulse_labs"
+
+[project.scripts]
+worldbank-macro-fx-country-radar-mcp = "src.main:main"
+macro-fx-radar-mcp = "src.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
