@@ -45,7 +45,8 @@
       "editor": "number",
       "default": 30,
       "minimum": 7,
-      "maximum": 90
+      "maximum": 90,
+      "prefill": 30
     },
     "referenceSaasPriceUsd": {
       "title": "Reference B2B SaaS Monthly List Price (Base Currency)",
@@ -53,7 +54,8 @@
       "description": "Reference monthly B2B SaaS tier price in base currency (for example 49.0 USD) used to compute PPP & FX-adjusted localized country pricing suggestions.",
       "editor": "number",
       "default": 49.0,
-      "minimum": 1.0
+      "minimum": 1.0,
+      "prefill": 49.0
     },
     "includeRestCountries": {
       "title": "Query REST Countries (/v3.1/) Enrichment",
@@ -100,7 +102,8 @@
         "online_tam_desc",
         "fx_stability_asc"
       ],
-      "default": "market_sizing_score_desc"
+      "default": "market_sizing_score_desc",
+      "prefill": "market_sizing_score_desc"
     },
     "maxResults": {
       "title": "Max Country Profiles to Emit",

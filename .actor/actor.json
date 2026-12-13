@@ -13,5 +13,15 @@
   "storages": {
     "dataset": "./dataset_schema.json"
   },
-  "dockerfile": "../Dockerfile"
+  "dockerfile": "../Dockerfile",
+  "seoTitle": "World Bank Macro & ECB FX Market-Sizing MCP",
+  "seoDescription": "Zero-config World Bank macro and ECB FX volatility MCP. Scores 0-100 country market sizing and FX purchasing power for SaaS expansion. No API keys.",
+  "categories": [
+    "MCP_SERVER",
+    "BUSINESS",
+    "AI",
+    "LEAD_GENERATION"
+  ],
+  "readme": "../README.md",
+  "webServerMcpPath": "/mcp"
 }
