@@ -2,6 +2,11 @@
 
 Query strictly official unauthenticated public JSON APIs (**World Bank `/v2/`**, **Frankfurter ECB FX `/v1/latest` & time-series with `api.frankfurter.app` fallback**, and **REST Countries `/v3.1/`**) with **Zero scraping**, **Zero CAPTCHA**, **DNS-pinned HTTPS SSRF protection**, and **Zero-PII scrubbing** — packaged as an **Apify Store Actor (Pay-Per-Event)**, zero-dependency Python CLI, and **Hosted/Stdio Model Context Protocol (MCP) Server** (`uvx` zero-clone ready).
 
+> **Run Zero-Clone via `uvx` or Upgrade Your B2B Workflow:**
+> - **Explore All 23 Live Hosted MCPs & 5 Printable White-Label Report Previews:** [DevPulse Labs Hub](https://allengoldon.github.io/) · [Apify Store (`devpulse_labs`)](https://apify.com/devpulse_labs) · [GitHub Source](https://github.com/allengoldon/worldbank-macro-fx-country-radar-mcp)
+> - **Need Cross-Border EU XRechnung / Japan E-Invoice or US Regulatory Packs?** → [**EU/JP E-Invoice Kit ($39/$79)**](https://havsoul.gumroad.com/l/eu-xrechnung-japan-einvoice-compliance-pack) ([Live Preview](https://allengoldon.github.io/previews/eu-xrechnung-jp-einvoice-audit.html)) · [**US Regulatory Pack ($49/$99)**](https://havsoul.gumroad.com/l/us-regulatory-sec-federal-register-pack) ([Live Preview](https://allengoldon.github.io/previews/us-regulatory-sec-federal-register-dossier.html))
+> - **Get All 10+ Engineering, GEO, DevSecOps & MCP Kits (Save 60%+):** → [**DevPulse All-Access Bundle ($99 Solo / $149 Team)**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle)
+
 Built for **B2B SaaS growth teams, international pricing & GTM strategists, FP&A analysts, and autonomous market-intelligence agents** needing verified country macro fundamentals, ECB FX volatility metrics, 0–100 market-sizing scores, and PPP/FX-adjusted localized SaaS pricing parity.
 
 ---
